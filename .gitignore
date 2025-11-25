@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Logs and alerts
+logs/
+alerts/
+
+# Audio data
+src/tmp_audio/
+*.wav
+*.mp3
+
+# Model files (optional: include if needed)
+models/**/*.joblib
+
+# Streamlit cache
+.streamlit/
+
+# Config
+config.json
+
+# Windows crap
+Thumbs.db
+desktop.ini
