@@ -5,7 +5,8 @@ spacy
 sounddevice
 soundfile
 pyttsx3
-whisper
+openai-whisper
+speechrecognition
 tqdm
 joblib
 streamlit
