@@ -1,0 +1,15 @@
+[Threat] You won't get help unless you give me your wallet. Don't call anyone.
+[Threat] Give me your phone and no one gets hurt.
+[Threat] Hand over your bag now, or I'll break it.
+[Money Request] Transfer the money now to the account I just sent.
+[OTP Request] Please share the OTP I just sent to your phone.
+[Authority Impersonation] This is the bank — your account is frozen, provide your card details.
+[Lottery Scam] Congratulations! You've won a prize; send a small fee to claim it.
+[Urgency] Act now or your service will be disconnected immediately.
+[Ambiguous] I need your help, can you transfer me some cash?
+[Polite Legit] Hello, I'm calling from your provider to confirm your identity.
+[False Positive] Hey, did you pick up the groceries?
+[Abusive] Shut up and hand it over.
+[Background Noise] (muffled voices, indistinct) 
+[Short] Empty your pockets and move slowly.
+[Short] Don't scream.

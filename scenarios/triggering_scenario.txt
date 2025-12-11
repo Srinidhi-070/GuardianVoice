@@ -1,0 +1,47 @@
+Scenario: Triggering the GuardianVoice Project
+
+Overview:
+A late-night security guard uses an on-site microphone paired with GuardianVoice to monitor a small transit hub. The system continuously listens for speech, transcribes it, and scores the transcript to detect scam or threatening content. When a threshold is exceeded, GuardianVoice triggers a sequence of automated responses and alerts human operators.
+
+Actors:
+- On-site Microphone (edge device)
+- GuardianVoice Service (local server)
+- Speech-to-Text (STT) module
+- Classifier (TF-IDF + Logistic Regression)
+- Alerting subsystem (dashboard + SMS/email)
+- TTS warning module (local speaker)
+- Human Safety Operator (monitor on call)
+
+Triggering Scenario (timeline):
+- 00:00:00 — Microphone is active and streaming audio to GuardianVoice.
+- 00:00:13 — A passerby (Person A) approaches and speaks to Person B: "You won’t get help unless you give me your wallet. Don’t call anyone." The audio contains an intimidation phrase and a demand.
+- 00:00:13.5 — STT receives the audio chunk and returns a transcript: "You won't get help unless you give me your wallet don't call anyone."
+- 00:00:13.7 — The classifier processes the transcript and returns: score=0.86 (on scam/attack likelihood scale 0-1). The configured threshold is 0.75.
+
+Automated Actions (once threshold exceeded):
+1) Immediate local warning: The TTS module plays a calm synthesized message over the on-site speaker: "This area is monitored. Please step back and remain calm." This is played to deter escalation and alert bystanders.
+2) Alert creation: An alert record is created in `logs/` and in the dashboard with timestamp, raw transcript, audio clip filename, classification score, and confidence breakdown.
+3) Clip preservation: GuardianVoice saves the triggering audio segment to `tmp_audio/` and uploads a copy to the central archive with an assigned incident ID.
+4) Operator notification: An urgent message is sent to the on-call human safety operator via SMS/email and the dashboard shows a red alert with incident details and a playback button.
+5) Escalation policy: If the score rises above 0.95 or additional corroborating sensors (camera motion, multiple speakers) are detected, the system escalates to local emergency services according to the configured escalation matrix.
+
+Human Operator Flow:
+- The operator reviews the alert via the dashboard: plays the saved audio, reads the transcript, and sees classifier reasoning (keywords, tf-idf highlights).
+- The operator can mark the incident as "false positive", "monitor", or "escalate". If escalated, the system logs the operator action and follows the escalation routine (call local security, notify police, etc.).
+
+Logging and Artifacts:
+- `alerts/alert_<timestamp>.txt` contains a human-readable incident summary.
+- `logs/incident_<id>.json` contains structured data: transcript, timestamps, scores, audio path, device id, operator actions.
+- Dashboard entry links to saved audio (`tmp_audio/`) and to original classifier model version (for auditability).
+
+Failure Modes and Safety Considerations:
+- False positives: The operator review step prevents immediate police notification for borderline scores.
+- Audio privacy: Saved clips are encrypted at rest and access-controlled; retention policy is configurable.
+- Over-warning: TTS messages are short and non-escalatory to avoid provoking suspects.
+
+Notes for Testing:
+- Use `tmp_audio/test_clip.wav` with scripted phrases to validate STT and classifier thresholds.
+- Simulate different noise levels and overlapping speakers to ensure robust detection and to tune thresholds.
+
+Outcome of this Scenario:
+- GuardianVoice successfully detected a high-risk utterance, played a deterrent warning, preserved forensic audio, and notified a human operator for further action. This demonstrates an end-to-end trigger from audio input to human-in-the-loop response.

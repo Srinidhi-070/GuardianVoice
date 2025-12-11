@@ -4,7 +4,7 @@ import uuid
 import sounddevice as sd
 import soundfile as sf
 
-def record_chunk(duration=6, fs=16000, out_dir="tmp_audio"):
+def record_chunk(duration=15, fs=16000, out_dir="tmp_audio"):
     """
     Record `duration` seconds from default microphone, save as wav, return filepath.
     """

@@ -8,3 +8,4 @@ pyttsx3
 whisper
 tqdm
 joblib
+streamlit

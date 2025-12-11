@@ -18,7 +18,7 @@ from src.scorer import load_model_bundle, get_ml_prob, combine_scores
 from src.tts_warn import speak_simple
 
 # config (tune these defaults)
-CHUNK_DURATION = 6           # seconds recorded per chunk
+CHUNK_DURATION = 15          # seconds recorded per chunk
 ALERT_THRESHOLD = 0.6        # speak a warning
 ESCALATE_THRESHOLD = 0.85    # stronger action (log + escalate)
 PAUSE_BETWEEN_CHUNKS = 0.4   # seconds
@@ -60,7 +60,15 @@ def analyze_and_act(audio_path: str):
 
     # 2) Rule checks & ML
     flags = rule_checks(text)
-    ml_prob = get_ml_prob(text, MODEL_BUNDLE)
+    try:
+        ml_prob = get_ml_prob(text, MODEL_BUNDLE)
+    except ValueError as e:
+        # Clear diagnostic when feature-size mismatch or similar occurs
+        print("[ERROR] ML model prediction failed:", str(e))
+        print("[ERROR] This often happens when the loaded classifier expects a different number of input features (e.g. TF-IDF + numeric features).")
+        print("[ERROR] Consider retraining the TF-IDF model in this environment or ensure the scorer appends numeric features used during training.")
+        # fallback: set ml_prob to None so rules still operate
+        ml_prob = None
 
     # --- load thresholds from config if present (optional live tuning) ---
     alert_th = ALERT_THRESHOLD
