@@ -91,7 +91,6 @@ GuardianVoice is an intelligent voice monitoring system that protects users from
 
 **🎉 That's it! The batch file handles everything automatically! 🎉**
 
-<img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="100">
 
 **✅ Auto-creates virtual environment**  
 **✅ Auto-installs dependencies**  
@@ -102,10 +101,6 @@ GuardianVoice is an intelligent voice monitoring system that protects users from
 </div>
 
 ### 🎮 Interactive Menu System
-
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="100">
-</div>
 
 The batch file provides an interactive menu:
 
@@ -197,10 +192,6 @@ flowchart TD
 
 ### 🎭 Detection Engine Breakdown
 
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="100">
-</div>
-
 <table align="center">
 <tr><th>🔧 Component</th><th>⚙️ Technology</th><th>🎯 Purpose</th></tr>
 <tr><td>🎤 <b>Audio Capture</b></td><td>sounddevice + soundfile</td><td>Real-time 15-second audio chunks</td></tr>
@@ -215,10 +206,6 @@ flowchart TD
 ### 🎪 Amazing Stats
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="100">
-</div>
-
-<div align="center">
 
 | 🏆 **Feature** | 📊 **Performance** |
 |:---:|:---:|
@@ -231,15 +218,7 @@ flowchart TD
 
 </div>
 
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="100">
-</div>
-
 ## 🔧 Configuration
-
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="100">
-</div>
 
 ### ⚙️ Easy Threshold Adjustment
 
@@ -264,10 +243,6 @@ Create a `config.json` file to customize detection sensitivity:
 </div>
 
 ## 📁 Project Structure
-
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/212257463-4d082cb4-7483-4eaf-bc25-6dde2628aabd.gif" width="100">
-</div>
 
 ```
 🛡️ GuardianVoice/
@@ -294,16 +269,7 @@ Create a `config.json` file to customize detection sensitivity:
     ├── 📜 demo_collage_lines.txt
     └── 🎯 triggering_scenario.txt
 ```
-
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7763.gif" width="100">
-</div>
-
 ## 🎯 Detection Capabilities
-
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7763.gif" width="100">
-</div>
 
 ### 🔍 Rule-Based Detection Engine
 
@@ -321,31 +287,16 @@ Create a `config.json` file to customize detection sensitivity:
 
 ### 🤖 Machine Learning Engine
 
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/212257463-4d082cb4-7483-4eaf-bc25-6dde2628aabd.gif" width="100">
-</div>
-
 - 📊 **TF-IDF Feature Extraction** - Advanced text vectorization
 - ⚖️ **Logistic Regression Model** - Proven classification algorithm  
 - 🎓 **Synthetic Training Data** - 1000+ scam conversation examples
 - 🔄 **Continuous Learning** - Adapts to new scam patterns
 - 🎯 **High Accuracy** - Minimizes false positives
 
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="100">
-</div>
-
 ## 🛡️ Safety & Privacy
-
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="100">
-</div>
-
 <div align="center">
 
 ### 🔒 **Your Privacy is Our Priority**
-
-<img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="400">
 
 </div>
 
@@ -379,10 +330,6 @@ Create a `config.json` file to customize detection sensitivity:
 </td>
 </tr>
 </table>
-
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="100">
-</div>
 
 <div align="center">
 
@@ -427,8 +374,6 @@ See the [LICENSE](LICENSE) file for details.
 ---
 
 ## ⚠️ Important Disclaimer
-
-<img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="100">
 
 **GuardianVoice is designed to assist in scam detection but is not foolproof.**
 
