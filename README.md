@@ -130,17 +130,7 @@ Access the dashboard at `http://localhost:8501` to:
 - 📊 Analyze scam detection patterns
 
 ## 🚀 How It Works
-
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7763.gif" width="100">
-</div>
-
 ### ⚡ Real-Time Processing Pipeline
-
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="500">
-</div>
-
 ```mermaid
 flowchart TD
     A[🎤 Audio Input<br/>15s chunks] --> B[🗣️ Speech-to-Text<br/>Whisper AI]
@@ -327,8 +317,6 @@ Create a `config.json` file to customize detection sensitivity:
 
 ## 🤝 Contributing
 
-<img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="100">
-
 **We welcome contributions! Join our mission to fight scams! 🚀**
 
 </div>
@@ -344,8 +332,6 @@ Create a `config.json` file to customize detection sensitivity:
 <div align="center">
 
 ### 🏆 Contributors
-
-<img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="100">
 
 **Special thanks to all contributors making the internet safer! 🙏**
 
